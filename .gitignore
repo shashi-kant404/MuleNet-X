@@ -1,0 +1,36 @@
+# ── Large data files ──────────────────────────────
+data/raw/
+data/processed/
+
+# ── Trained models ────────────────────────────────
+models/
+
+# ── Python environment ────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ── Jupyter ───────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── VS Code ───────────────────────────────────────
+.vscode/
+
+# ── Windows ───────────────────────────────────────
+Thumbs.db
+desktop.ini
+
+# ── Streamlit ─────────────────────────────────────
+.streamlit/
+
+# ── Temporary files ──────────────────────────────
+*tempCodeRunnerFile.py
+*.log
+
+# ── Environment variables ────────────────────────
+.env
+.env.*
+!.env.example
